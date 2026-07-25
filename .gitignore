@@ -1,0 +1,43 @@
+### Java compiled files ###
+*.class
+out/
+build/
+dist/
+sources.txt
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+
+### Eclipse ###
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+bin/
+
+### NetBeans ###
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Operating system files ###
+.DS_Store
+Thumbs.db
+
+### SQLite database ###
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+### Log and error files ###
+*.log
+hs_err_pid*
